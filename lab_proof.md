@@ -21,8 +21,7 @@ error-autopsy   post-task-retro   weekly-skill-review   ...
 
 Screenshots:
 
-- [`screenshots/skills_installed.png`](./screenshots/skills_installed.png): the skills folder in Finder or the terminal
-- [`screenshots/skill_triggered.png`](./screenshots/skill_triggered.png): Claude Code showing "Launching skill: …" for one skill
+- [`screenshots/skills_installed.jpg`](./screenshots/skills_installed.jpg): Claude Code's `/skills` menu lists `error-autopsy`, `post-task-retro` and `weekly-skill-review` as **user** skills, all enabled.
 
 ## 2. Step 5: YAML and discovery check
 
