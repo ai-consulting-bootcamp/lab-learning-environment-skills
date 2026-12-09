@@ -1,15 +1,6 @@
 ---
 name: error-autopsy
-description: >-
-  Use for methodical diagnosis of concrete failures, including bugs, failed runs,
-  failing tests, stack traces, red CI, broken installs, unexpected output, or
-  "it worked yesterday." Trigger on requests like "Here's the stack trace - walk
-  me through an autopsy," "The test failed; hypothesize then give me the smallest
-  check," "This broke after the last change and I don't know why," "help me debug,"
-  "what does this error mean," or "why is this failing." Also use when a user pastes
-  an error or traceback and wants a methodical path, or requests a postmortem of a
-  specific failure during debugging or right after a fix. For patch-only requests,
-  use diagnosis internally as needed and focus on the direct fix.
+description: Guides methodical diagnosis of concrete failures (bugs, failed runs or tests, stack traces, CI failures, broken installs, or unexpected output) with ranked hypotheses and the smallest useful check. Use for debug or root-cause requests, pasted errors needing diagnosis, or a postmortem of one specific incident; skip weekly synthesis.
 metadata:
   author: Patricia Luengo
 ---

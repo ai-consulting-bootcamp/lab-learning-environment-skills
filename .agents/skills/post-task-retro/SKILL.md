@@ -1,7 +1,8 @@
 ---
 name: post-task-retro
-description: Creates a compact learning note when the user finishes or deliberately stops a task and wants to capture lessons, including wrap-ups, debriefs, or learning summaries. Skip ongoing work, planning, active bugs, and weekly reviews.
-author: Patricia Luengo
+description: Creates a concise learning note after a completed or deliberately stopped task. Use for task wrap-ups, debriefs, or lessons learned; skip ongoing work, planning, active debugging, and weekly reviews.
+metadata:
+  author: Patricia Luengo
 ---
 
 # Post-task retro
