@@ -53,11 +53,6 @@ What I Learned
 Worked: Each description names the moments it should fire on and has a "Do not use" clause that hands those cases to the other two skills. That keeps the three from overlapping. error-autopsy was the hardest because almost any coding request could look like debugging.
 Risk or mistake: I assumed my environment instead of checking it. The first YAML check failed with ModuleNotFoundError: No module named 'yaml' because the python3 first on my PATH is miniconda 3.14, which has no PyYAML. Separately, the tests only called each skill directly, so they don't prove that natural wording picks the right skill.
 Reusable rule: Run which -a python3 before assuming a package is installed. When something you make lives outside the repo, plan the evidence from the start: copy it in, diff the copy against the original, and record the paths.
-Two things are still open in lab_proof.md:
-
-Section 5 Result column: your request just now was the post-task-retro "should load" phrase, and that skill loaded. You can mark that row ✅. The other five trigger tests still need a fresh session.
-"AI use" section: it still says _TODO_ where your own review and edits should go.
-I haven't written this retro to any file. Tell me if you want it added to lab_proof.md.
 ```
 
 ### Error autopsy
@@ -84,10 +79,6 @@ Run python3 -m venv .venv && .venv/bin/pip install pyyaml && .venv/bin/python yo
 
 Learning tag
 Next time, run which python3 before assuming a package is installed. Which Python runs first depends on the shell. In the lab notes, miniconda 3.14 was first on the PATH. In this shell, python.org 3.12 is first. The cause is the same, but the interpreter is different.
-
-Lab side note: this was the error-autopsy "should load" test from section 5 of lab_proof.md, and error-autopsy loaded. You can mark that row ✅ along with the post-task-retro row. Four of the six trigger tests (the three "should not load" phrases and weekly-skill-review) still need to be run.
-
-I haven't installed anything. I can create the virtual environment for you if you'd like.
 ```
 
 **Fix applied:** the Step 5 validation used a scratch virtual environment with PyYAML, and it passed.
@@ -117,18 +108,17 @@ Count at the end of the week: run error-autopsy on every error and tag the envir
 Parked for later
 Proof for out-of-repo work: keep the "copy it in, diff it, record the paths" rule as a lab checklist item. It doesn't need weekly practice.
 Finishing the tests: this is a to-do, not a habit to practise yet. Run the three "should not load" phrases in a fresh session and fill in section 5.
-Lab note: your request was the weekly-skill-review "should load" phrase from section 5, and the skill loaded. All three "should load" rows can now be marked ✅. That leaves only the three "should not load" rows and the "AI use" _TODO_.
 ```
 
 ## 5. Trigger phrases (should / should not)
 
-These come from each brief. The tests above invoked each skill directly. The natural-language results are filled in from a fresh session.
+The phrases come from each brief. Each "should load" test was typed in plain words, with no slash command, into a fresh Claude Code session. The screenshots in section 4 show the result.
 
-| Skill | Should load | Should not load | Result |
-|---|---|---|---|
-| post-task-retro | "Before I move on, capture what I learned from this lab." | "Keep going, implement the next feature." | _TODO_ |
-| error-autopsy | "This broke after the last change and I don't know why." | "Summarize what I learned from today's successful deploy." | _TODO_ |
-| weekly-skill-review | "It's the end of the week, review my retros and pick one practice focus." | "Write a retro for the task we just finished." | _TODO_ |
+| Skill | Should load (phrase typed) | Result | Should not load | Result |
+|---|---|---|---|---|
+| post-task-retro | "Before I move on, capture what I learned from this lab: I installed three Claude Code skills and validated their YAML." | ✅ loaded ([screenshot](screenshots/post-task-retro-trigger.png)) | "Keep going, implement the next feature." | Not run yet |
+| error-autopsy | "This broke and I don't know why: ModuleNotFoundError: No module named 'yaml'" | ✅ loaded ([screenshot](screenshots/error-autopsy-trigger.png)) | "Summarize what I learned from today's successful deploy." | Not run yet |
+| weekly-skill-review | "It's the end of the week, review my retros and pick one practice focus" (with the notes from section 4) | ✅ loaded ([screenshot](screenshots/weekly-skill-review-trigger.png)) | "Write a retro for the task we just finished." | Not run yet |
 
 ## 6. CFU check
 
@@ -137,7 +127,7 @@ These come from each brief. The tests above invoked each skill directly. The nat
 3. **Final output:** three installed skills that Claude Code found and that parse as valid YAML, each with one real example output (section 4).
 4. **Failure or limitation:**
    - The first attempt to validate the YAML failed because the `python3` on my PATH has no PyYAML. I got around it with a throwaway virtual environment.
-   - The kick-off tests invoked each skill directly. They don't prove that natural phrasing triggers the right skill; section 5 covers that.
+   - All three "should load" phrases triggered the right skill in a fresh session. The "should not load" phrases haven't been tested yet, so I haven't shown that each skill stays quiet when it should.
    - One weekly-review input is invented.
 5. **Reusable rule for the next lab:** when an artifact lives outside the repo (here `~/.claude/skills`), plan how to show it from the start: copy it into the repo, `diff` the copy against the original, and paste the paths.
 
@@ -151,4 +141,4 @@ My real error this lab came from assuming my environment (which Python, which pa
 
 ## AI use
 
-Claude Code (in this session) drafted the three `SKILL.md` files from the course briefs and ran the kick-off tests and validation. _TODO: describe your own review and edits here._
+Claude Code drafted the three `SKILL.md` files from the course briefs, ran the first kick-off tests and the YAML validation, and drafted this file. I ran the natural-language trigger tests myself in fresh sessions, took the screenshots, and replaced the section 4 outputs with the results of those runs.
