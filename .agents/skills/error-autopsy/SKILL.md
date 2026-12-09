@@ -1,6 +1,6 @@
 ---
 name: error-autopsy
-description: Guides methodical diagnosis of concrete failures (bugs, failed runs or tests, stack traces, CI failures, broken installs, or unexpected output) with ranked hypotheses and the smallest useful check. Use for debug or root-cause requests, pasted errors needing diagnosis, or a postmortem of one specific incident; skip weekly synthesis.
+description: Guides diagnosis of one concrete failure when the user asks why it failed or provides an error or traceback and wants the next check. Trigger on failed runs or tests, CI failures, broken installs, unexpected output, or "what does this error mean?" Skip general architecture reviews and multi-incident weekly synthesis.
 metadata:
   author: Patricia Luengo
 ---

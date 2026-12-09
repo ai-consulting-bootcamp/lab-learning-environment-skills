@@ -1,6 +1,6 @@
 ---
 name: post-task-retro
-description: Creates a concise learning note after a completed or deliberately stopped task. Use for task wrap-ups, debriefs, or lessons learned; skip ongoing work, planning, active debugging, and weekly reviews.
+description: Creates a concise learning note when a user says a task is finished or deliberately stopping and wants a wrap-up or lesson. Trigger on "I finished this task" or "I'm stopping here; capture what I learned." Skip in-progress work, active debugging, and weekly synthesis.
 metadata:
   author: Patricia Luengo
 ---

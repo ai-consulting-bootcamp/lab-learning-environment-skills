@@ -1,6 +1,6 @@
 ---
 name: weekly-skill-review
-description: Synthesizes multiple retros, error autopsies, lab notes, or learning logs into 2-4 themes and one next-week deliberate-practice focus. Use for week or module-end and pre-sprint reviews, recurring learning patterns, or deciding what to practice from notes. Trigger on "Review my retros and pick a focus for next week" or "Turn my error digests into a practice plan." Skip single-task retros, one active error, and task planning.
+description: Use when users ask "Review my retros and pick a focus for next week" or "Turn my error digests into a practice plan." Synthesizes multiple retros, autopsies, or lab notes into 2-4 themes and one next-week practice focus, especially for week-end, module-end, or pre-sprint reviews. Skip single-task retros, one-off errors, and ordinary task planning.
 ---
 
 # Weekly Skill Review
