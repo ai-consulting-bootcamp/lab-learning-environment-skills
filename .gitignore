@@ -1,0 +1,23 @@
+
+# Private Wristwatch Wardrobe project materials
+/references/wristwatch-wardrobe/
+
+# Private learning notes and retrospectives
+/learning/
+
+# API keys and local credentials
+.env
+.env.*
+!.env.example
+
+# Local VS Code settings
+/.vscode/
+
+# Python temporary files
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Operating system files
+.DS_Store
+Thumbs.db
